@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>DCIM</key>
+	<dict>
+		<key>100APPLE</key>
+		<dict>
+			<key>IMG_0001.JPG</key>
+			<data>
+			/9j/4HN5bnRoZXRpYyBqcGVn/9k=
+			</data>
+			<key>IMG_0002.HEIC</key>
+			<data>
+			c3ludGhldGljIGhlaWM=
+			</data>
+		</dict>
+	</dict>
+	<key>Downloads</key>
+	<dict/>
+</dict>
+</plist>

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Tooling
+.python-version
+.env
+.env.*
+!.env.example
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Device data: never commit anything read from a real phone or Mac.
+# Raw dumps go here; committed fixtures under tests/fixtures/ are synthetic.
+private/
+tests/fixtures/private/
+*.raw.plist
+*.raw.json
+snapshots/
+drafts/
+previews/
+# Store folders for v4 device data (the helpers also refuse to write them in the repo).
+backups/
+files/
+logs/
+
+# Claude Code local state
+.claude/settings.local.json

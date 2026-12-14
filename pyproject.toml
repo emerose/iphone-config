@@ -1,0 +1,47 @@
+[project]
+name = "iphone-config"
+version = "0.0.0"
+description = "Claude skill and Python helpers for inspecting and configuring a USB-connected iPhone from a Mac"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    # Pinned: the library's API changes between releases (fully async as of 11.x).
+    # Bump deliberately, keep skill/iphone-config/scripts/requirements.txt and
+    # doctor.PINNED_LIBRARY in step (tests/test_core.py checks all three),
+    # and re-run the checks in docs/device-checklists.md.
+    "pymobiledevice3==11.70.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+# No [build-system]: uv treats this as a virtual project. scripts/iphone runs the package
+# with `uv run` in a checkout, else from a private venv (see docs/SPEC.md, Decisions).
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["skill/iphone-config/scripts"]
+markers = [
+    "device: needs a real, paired iPhone over USB (deselected by default)",
+    "device_write: writes to the phone; spare phone only (deselected by default)",
+]
+addopts = "-m 'not device and not device_write'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pyright]
+# The package lives under the skill, not at the repo root.
+extraPaths = ["skill/iphone-config/scripts", "tests"]
+# The uv environment, so pytest and pymobiledevice3 resolve.
+venvPath = "."
+venv = ".venv"

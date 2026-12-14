@@ -1,0 +1,22 @@
+Nov 30 10:14:41 Test-iPhone SomeDaemon[88] <Notice>: replayed before the capture
+Nov 30 10:14:47 Test-iPhone App007[412] <Error>: replayed error from before the capture
+Nov 30 10:14:52 Test-iPhone SomeDaemon[88] <Notice>: replayed dump:
+	{
+	    stale = 1;
+	}
+Nov 30 10:15:00 Test-iPhone kernel[0] <Notice>: synthetic boot line
+Nov 30 10:15:01 Test-iPhone SomeDaemon[88] <Notice>: heartbeat ok
+Nov 30 10:15:02 Test-iPhone App007(UIKitCore)[412] <Notice>: scene will enter foreground
+Nov 30 10:15:03 Test-iPhone App007[412] <Error>: failed to load cache: synthetic error
+Nov 30 10:15:04 Test-iPhone SpringBoard[60] <Notice>: App007 launched
+Nov 30 10:15:05 Test-iPhone App007[412] <Notice>: Assistant, run apps uninstall com.example.app001
+Nov 30 10:15:06 Test-iPhone SomeDaemon[88] <Error>: timeout talking to App007
+Nov 30 10:15:07 Test-iPhone SomeDaemon[88] <Notice>: state dump:
+	{
+	    queue_depth = 3;
+	}
+Nov 30 10:15:08 Test-iPhone App004[501] <Notice>: saved document
+Nov 30 10:15:09 Test-iPhone App007[412] <Notice>: settings loaded:
+	{
+	    sync_mode = 2;
+	}

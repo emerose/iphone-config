@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>connections</key>
+		<array>
+			<string>USB</string>
+		</array>
+		<key>device_class</key>
+		<string>iPhone</string>
+		<key>ios</key>
+		<string>27.0</string>
+		<key>name</key>
+		<string>Test iPhone</string>
+		<key>product_type</key>
+		<string>iPhone99,1</string>
+		<key>udid</key>
+		<string>00000000-0000000000000000</string>
+	</dict>
+</array>
+</plist>

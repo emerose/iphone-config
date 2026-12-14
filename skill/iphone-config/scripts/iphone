@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# Launcher for the iphonectl helpers. Prints one JSON object per command.
+#
+# 1. In a repo checkout with uv on PATH: `uv run` against the repo's lockfile.
+# 2. Otherwise: a private venv under ~/Library/Application Support/iphone-config/venv,
+#    built once from requirements.txt (pymobiledevice3 pinned) with the first of
+#    python3.13, python3.12, python3.11, python3 that is Python 3.11 or later.
+set -euo pipefail
+
+src="${BASH_SOURCE[0]}"
+while [ -L "$src" ]; do
+  dir="$(cd -P "$(dirname "$src")" && pwd)"
+  src="$(readlink "$src")"
+  [[ "$src" != /* ]] && src="$dir/$src"
+done
+here="$(cd -P "$(dirname "$src")" && pwd)"
+repo="$(cd "$here/../../.." 2>/dev/null && pwd || true)"
+export PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}"
+
+if command -v uv >/dev/null 2>&1 && [ -f "$repo/pyproject.toml" ] && grep -q '^name = "iphone-config"' "$repo/pyproject.toml"; then
+  exec uv run --quiet --project "$repo" python -m iphonectl "$@"
+fi
+
+# Exit status 0 only for Python 3.11 or later.
+version_ok='import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)'
+
+find_python() {
+  local cand p
+  for cand in python3.13 python3.12 python3.11 python3; do
+    p="$(command -v "$cand" 2>/dev/null)" || continue
+    if "$p" -c "$version_ok" >/dev/null 2>&1; then
+      echo "$p"
+      return 0
+    fi
+  done
+  return 1
+}
+
+venv="${IPHONECTL_VENV:-$HOME/Library/Application Support/iphone-config/venv}"
+stamp="$venv/.requirements"
+# The stamp is requirements.txt plus a "# python X.Y" line naming the interpreter the
+# venv was built with. A venv without that line (or built from an older requirements.txt,
+# or whose python no longer runs) is rebuilt.
+stamp_ok() {
+  [ -x "$venv/bin/python" ] && [ -f "$stamp" ] || return 1
+  grep -Eq '^# python 3\.(1[1-9]|[2-9][0-9])$' "$stamp" || return 1
+  [ "$(grep -v '^# python ' "$stamp")" = "$(cat "$here/requirements.txt")" ]
+}
+
+if ! stamp_ok; then
+  if ! py="$(find_python)"; then
+    echo '{"ok": false, "data": null, "error": {"code": "LIBRARY_MISSING", "message": "No Python 3.11 or later found (tried python3.13, python3.12, python3.11, python3).", "fix": "Install Python 3.11+ or uv on this Mac, then run again."}}'
+    exit 1
+  fi
+  ver="$("$py" -c 'import sys; print("%d.%d" % sys.version_info[:2])')"
+  {
+    "$py" -m venv --clear "$venv" && "$venv/bin/pip" install --quiet -r "$here/requirements.txt"
+  } >&2 || {
+    echo '{"ok": false, "data": null, "error": {"code": "LIBRARY_MISSING", "message": "could not build the helper environment", "fix": "Check network access and that Python 3.11+ or uv is installed, then run again."}}'
+    exit 1
+  }
+  { cat "$here/requirements.txt"; echo "# python $ver"; } >"$stamp"
+fi
+exec "$venv/bin/python" -m iphonectl "$@"

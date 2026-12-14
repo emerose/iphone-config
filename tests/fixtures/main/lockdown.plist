@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BuildVersion</key>
+	<string>00A000</string>
+	<key>CPUArchitecture</key>
+	<string>arm64e</string>
+	<key>DeviceClass</key>
+	<string>iPhone</string>
+	<key>DeviceName</key>
+	<string>Test iPhone</string>
+	<key>HardwareModel</key>
+	<string>X99AP</string>
+	<key>PasswordProtected</key>
+	<true/>
+	<key>ProductType</key>
+	<string>iPhone99,1</string>
+	<key>ProductVersion</key>
+	<string>27.0</string>
+	<key>TimeIntervalSince1970</key>
+	<real>1796051700.0</real>
+	<key>TimeZone</key>
+	<string>Etc/GMT+5</string>
+	<key>TimeZoneOffsetFromUTC</key>
+	<real>-18000.0</real>
+	<key>UniqueDeviceID</key>
+	<string>00000000-0000000000000000</string>
+</dict>
+</plist>

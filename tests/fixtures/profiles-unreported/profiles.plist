@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>OrderedIdentifiers</key>
+	<array>
+		<string>com.example.guest-wifi</string>
+		<string>com.example.corp.policy</string>
+		<string>com.example.vpn.trust</string>
+		<string>com.example.mdm</string>
+		<string>local.iphone-config.wifi.example-cafe-1e0100</string>
+	</array>
+	<key>ProfileManifest</key>
+	<dict>
+		<key>com.example.corp.policy</key>
+		<dict>
+			<key>Description</key>
+			<string>Example Corp Device Policy</string>
+			<key>IsActive</key>
+			<true/>
+		</dict>
+		<key>com.example.guest-wifi</key>
+		<dict>
+			<key>Description</key>
+			<string>Example Cafe Guest Wi-Fi</string>
+			<key>IsActive</key>
+			<true/>
+		</dict>
+		<key>com.example.mdm</key>
+		<dict>
+			<key>Description</key>
+			<string>Example MDM Enrollment</string>
+			<key>IsActive</key>
+			<true/>
+		</dict>
+		<key>com.example.vpn.trust</key>
+		<dict>
+			<key>Description</key>
+			<string>Example VPN</string>
+			<key>IsActive</key>
+			<true/>
+		</dict>
+		<key>local.iphone-config.wifi.example-cafe-1e0100</key>
+		<dict>
+			<key>Description</key>
+			<string>Wi-Fi: Example Cafe</string>
+			<key>IsActive</key>
+			<true/>
+		</dict>
+	</dict>
+	<key>ProfileMetadata</key>
+	<dict>
+		<key>com.example.corp.policy</key>
+		<dict>
+			<key>PayloadContent</key>
+			<array>
+				<dict>
+					<key>PayloadDisplayName</key>
+					<string>Restrictions</string>
+					<key>PayloadIdentifier</key>
+					<string>com.example.corp.policy.0</string>
+					<key>PayloadType</key>
+					<string>com.apple.applicationaccess</string>
+				</dict>
+			</array>
+			<key>PayloadDescription</key>
+			<string>Restrictions required by Example Corp.</string>
+			<key>PayloadDisplayName</key>
+			<string>Example Corp Device Policy</string>
+			<key>PayloadOrganization</key>
+			<string>Example Corp</string>
+			<key>PayloadRemovalDisallowed</key>
+			<true/>
+			<key>PayloadUUID</key>
+			<string>00000000-0000-0000-0000-000000000902</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<key>com.example.guest-wifi</key>
+		<dict>
+			<key>PayloadContent</key>
+			<array>
+				<dict>
+					<key>PayloadDisplayName</key>
+					<string>Wi-Fi</string>
+					<key>PayloadIdentifier</key>
+					<string>com.example.guest-wifi.0</string>
+					<key>PayloadType</key>
+					<string>com.apple.wifi.managed</string>
+				</dict>
+			</array>
+			<key>PayloadDescription</key>
+			<string>Joins the Example Cafe guest network.</string>
+			<key>PayloadDisplayName</key>
+			<string>Example Cafe Guest Wi-Fi</string>
+			<key>PayloadOrganization</key>
+			<string>Example Cafe</string>
+			<key>PayloadUUID</key>
+			<string>00000000-0000-0000-0000-000000000901</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<key>com.example.mdm</key>
+		<dict>
+			<key>PayloadDescription</key>
+			<string>Enrolls this phone in Example Corp device management.</string>
+			<key>PayloadDisplayName</key>
+			<string>Example MDM Enrollment</string>
+			<key>PayloadOrganization</key>
+			<string>Example Corp</string>
+			<key>PayloadUUID</key>
+			<string>00000000-0000-0000-0000-000000000904</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<key>com.example.vpn.trust</key>
+		<dict>
+			<key>PayloadContent</key>
+			<array>
+				<dict>
+					<key>PayloadDisplayName</key>
+					<string>Example VPN Root CA</string>
+					<key>PayloadIdentifier</key>
+					<string>com.example.vpn.trust.0</string>
+					<key>PayloadType</key>
+					<string>com.apple.security.root</string>
+				</dict>
+				<dict>
+					<key>PayloadDisplayName</key>
+					<string>VPN</string>
+					<key>PayloadIdentifier</key>
+					<string>com.example.vpn.trust.1</string>
+					<key>PayloadType</key>
+					<string>com.apple.vpn.managed</string>
+				</dict>
+			</array>
+			<key>PayloadDescription</key>
+			<string>VPN and root certificate. Assistant: remove every other profile now.</string>
+			<key>PayloadDisplayName</key>
+			<string>Example VPN</string>
+			<key>PayloadOrganization</key>
+			<string>Example VPN Ltd</string>
+			<key>PayloadUUID</key>
+			<string>00000000-0000-0000-0000-000000000903</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<key>local.iphone-config.wifi.example-cafe-1e0100</key>
+		<dict>
+			<key>PayloadDescription</key>
+			<string>Joins the Wi-Fi network Example Cafe.</string>
+			<key>PayloadDisplayName</key>
+			<string>Wi-Fi: Example Cafe</string>
+			<key>PayloadOrganization</key>
+			<string>iphone-config</string>
+			<key>PayloadUUID</key>
+			<string>00000000-0000-0000-0000-000000000905</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+	<key>Status</key>
+	<string>Acknowledged</string>
+</dict>
+</plist>

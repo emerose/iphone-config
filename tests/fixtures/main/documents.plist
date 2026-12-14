@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.example.app004</key>
+	<dict>
+		<key>../escape</key>
+		<data>
+		YSBuYW1lIG5vIHJlYWwgZmlsZSBzeXN0ZW0gaGFzCg==
+		</data>
+		<key>Exports</key>
+		<dict>
+			<key>Old</key>
+			<dict>
+				<key>archive.txt</key>
+				<data>
+				b2xkCg==
+				</data>
+			</dict>
+			<key>data.csv</key>
+			<data>
+			YSxiCjEsMgo=
+			</data>
+		</dict>
+		<key>Report 2026.pdf</key>
+		<data>
+		JVBERi0xLjQgc3ludGhldGljCg==
+		</data>
+		<key>notes.txt</key>
+		<data>
+		c3ludGhldGljIG5vdGVzCg==
+		</data>
+	</dict>
+	<key>com.example.app009</key>
+	<dict/>
+</dict>
+</plist>

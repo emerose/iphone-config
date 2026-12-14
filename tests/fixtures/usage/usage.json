@@ -1,0 +1,257 @@
+{
+ "apps": {
+  "com.apple.Maps": {
+   "launches": 200,
+   "minutes": 450.0
+  },
+  "com.apple.MobileSMS": {
+   "launches": 320,
+   "minutes": 720.0
+  },
+  "com.apple.Music": {
+   "launches": 160,
+   "minutes": 360.0
+  },
+  "com.apple.Preferences": {
+   "launches": 120,
+   "minutes": 270.0
+  },
+  "com.apple.camera": {
+   "launches": 240,
+   "minutes": 540.0
+  },
+  "com.apple.mobilephone": {
+   "launches": 400,
+   "minutes": 900.0
+  },
+  "com.apple.mobilesafari": {
+   "launches": 360,
+   "minutes": 810.0
+  },
+  "com.apple.mobileslideshow": {
+   "launches": 280,
+   "minutes": 630.0
+  },
+  "com.example.app001": {
+   "launches": 5,
+   "minutes": 2.5
+  },
+  "com.example.app004": {
+   "launches": 8,
+   "minutes": 7.0
+  },
+  "com.example.app007": {
+   "launches": 11,
+   "minutes": 11.5
+  },
+  "com.example.app010": {
+   "launches": 14,
+   "minutes": 16.0
+  },
+  "com.example.app013": {
+   "launches": 17,
+   "minutes": 20.5
+  },
+  "com.example.app016": {
+   "launches": 20,
+   "minutes": 25.0
+  },
+  "com.example.app019": {
+   "launches": 23,
+   "minutes": 29.5
+  },
+  "com.example.app022": {
+   "launches": 26,
+   "minutes": 34.0
+  },
+  "com.example.app025": {
+   "launches": 29,
+   "minutes": 38.5
+  },
+  "com.example.app028": {
+   "launches": 32,
+   "minutes": 43.0
+  },
+  "com.example.app031": {
+   "launches": 35,
+   "minutes": 47.5
+  },
+  "com.example.app034": {
+   "launches": 38,
+   "minutes": 52.0
+  },
+  "com.example.app037": {
+   "launches": 41,
+   "minutes": 56.5
+  },
+  "com.example.app040": {
+   "launches": 44,
+   "minutes": 61.0
+  },
+  "com.example.app043": {
+   "launches": 47,
+   "minutes": 5.5
+  },
+  "com.example.app046": {
+   "launches": 50,
+   "minutes": 10.0
+  },
+  "com.example.app049": {
+   "launches": 53,
+   "minutes": 14.5
+  },
+  "com.example.app052": {
+   "launches": 6,
+   "minutes": 19.0
+  },
+  "com.example.app055": {
+   "launches": 9,
+   "minutes": 23.5
+  },
+  "com.example.app058": {
+   "launches": 12,
+   "minutes": 28.0
+  },
+  "com.example.app061": {
+   "launches": 15,
+   "minutes": 32.5
+  },
+  "com.example.app064": {
+   "launches": 18,
+   "minutes": 37.0
+  },
+  "com.example.app067": {
+   "launches": 21,
+   "minutes": 41.5
+  },
+  "com.example.app070": {
+   "launches": 24,
+   "minutes": 46.0
+  },
+  "com.example.app073": {
+   "launches": 27,
+   "minutes": 50.5
+  },
+  "com.example.app076": {
+   "launches": 30,
+   "minutes": 55.0
+  },
+  "com.example.app079": {
+   "launches": 33,
+   "minutes": 59.5
+  },
+  "com.example.app082": {
+   "launches": 36,
+   "minutes": 4.0
+  },
+  "com.example.app085": {
+   "launches": 39,
+   "minutes": 8.5
+  },
+  "com.example.app088": {
+   "launches": 42,
+   "minutes": 13.0
+  },
+  "com.example.app091": {
+   "launches": 45,
+   "minutes": 17.5
+  },
+  "com.example.app094": {
+   "launches": 48,
+   "minutes": 22.0
+  },
+  "com.example.app097": {
+   "launches": 51,
+   "minutes": 26.5
+  },
+  "com.example.app100": {
+   "launches": 54,
+   "minutes": 31.0
+  },
+  "com.example.app103": {
+   "launches": 7,
+   "minutes": 35.5
+  },
+  "com.example.app106": {
+   "launches": 10,
+   "minutes": 40.0
+  },
+  "com.example.app109": {
+   "launches": 13,
+   "minutes": 44.5
+  },
+  "com.example.app112": {
+   "launches": 16,
+   "minutes": 49.0
+  },
+  "com.example.app115": {
+   "launches": 19,
+   "minutes": 53.5
+  },
+  "com.example.app118": {
+   "launches": 22,
+   "minutes": 58.0
+  },
+  "com.example.app121": {
+   "launches": 25,
+   "minutes": 2.5
+  },
+  "com.example.app124": {
+   "launches": 28,
+   "minutes": 7.0
+  },
+  "com.example.app127": {
+   "launches": 31,
+   "minutes": 11.5
+  },
+  "com.example.app130": {
+   "launches": 34,
+   "minutes": 16.0
+  },
+  "com.example.app133": {
+   "launches": 37,
+   "minutes": 20.5
+  },
+  "com.example.app136": {
+   "launches": 40,
+   "minutes": 25.0
+  },
+  "com.example.app139": {
+   "launches": 43,
+   "minutes": 29.5
+  },
+  "com.example.app142": {
+   "launches": 46,
+   "minutes": 34.0
+  },
+  "com.example.app145": {
+   "launches": 49,
+   "minutes": 38.5
+  },
+  "com.example.app148": {
+   "launches": 52,
+   "minutes": 43.0
+  },
+  "com.example.app151": {
+   "launches": 5,
+   "minutes": 47.5
+  },
+  "com.example.app154": {
+   "launches": 8,
+   "minutes": 52.0
+  },
+  "com.example.app157": {
+   "launches": 11,
+   "minutes": 56.5
+  },
+  "com.example.app160": {
+   "launches": 14,
+   "minutes": 61.0
+  },
+  "com.example.app163": {
+   "launches": 17,
+   "minutes": 5.5
+  }
+ },
+ "coverage_days": 120
+}

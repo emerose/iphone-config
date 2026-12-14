@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Language</key>
+	<string>en-US</string>
+	<key>Locale</key>
+	<string>en_US</string>
+	<key>SupportedLanguages</key>
+	<array>
+		<string>de</string>
+		<string>en</string>
+		<string>en-AU</string>
+		<string>en-GB</string>
+		<string>en-US</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>fr-CA</string>
+		<string>ja</string>
+	</array>
+	<key>SupportedLocales</key>
+	<array>
+		<string>de_DE</string>
+		<string>en_AU</string>
+		<string>en_GB</string>
+		<string>en_US</string>
+		<string>es_ES</string>
+		<string>fr_CA</string>
+		<string>fr_FR</string>
+		<string>ja_JP</string>
+	</array>
+</dict>
+</plist>

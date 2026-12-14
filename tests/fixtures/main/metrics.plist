@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>homeScreenHeight</key>
+	<real>860.0</real>
+	<key>homeScreenIconColumns</key>
+	<integer>4</integer>
+	<key>homeScreenIconDockMaxCount</key>
+	<integer>4</integer>
+	<key>homeScreenIconFolderColumns</key>
+	<integer>3</integer>
+	<key>homeScreenIconFolderMaxPages</key>
+	<integer>15</integer>
+	<key>homeScreenIconFolderRows</key>
+	<integer>3</integer>
+	<key>homeScreenIconHeight</key>
+	<real>64.0</real>
+	<key>homeScreenIconMaxPages</key>
+	<integer>15</integer>
+	<key>homeScreenIconRows</key>
+	<integer>6</integer>
+	<key>homeScreenIconWidth</key>
+	<real>64.0</real>
+	<key>homeScreenWidth</key>
+	<real>400.0</real>
+</dict>
+</plist>

@@ -1,0 +1,5085 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.AppStore</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>App Store</string>
+		<key>CFBundleExecutable</key>
+		<string>AppStore</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.AppStore</string>
+		<key>CFBundleName</key>
+		<string>App Store</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.Health</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Health</string>
+		<key>CFBundleExecutable</key>
+		<string>Health</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.Health</string>
+		<key>CFBundleName</key>
+		<string>Health</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.HiddenServiceA</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>HiddenServiceA</string>
+		<key>CFBundleExecutable</key>
+		<string>HiddenServiceA</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.HiddenServiceA</string>
+		<key>CFBundleName</key>
+		<string>HiddenServiceA</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+		<key>SBAppTags</key>
+		<array>
+			<string>hidden</string>
+		</array>
+	</dict>
+	<key>com.apple.HiddenServiceB</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>HiddenServiceB</string>
+		<key>CFBundleExecutable</key>
+		<string>HiddenServiceB</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.HiddenServiceB</string>
+		<key>CFBundleName</key>
+		<string>HiddenServiceB</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+		<key>SBAppTags</key>
+		<array>
+			<string>hidden</string>
+		</array>
+	</dict>
+	<key>com.apple.HiddenServiceC</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>HiddenServiceC</string>
+		<key>CFBundleExecutable</key>
+		<string>HiddenServiceC</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.HiddenServiceC</string>
+		<key>CFBundleName</key>
+		<string>HiddenServiceC</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+		<key>SBAppTags</key>
+		<array>
+			<string>hidden</string>
+		</array>
+	</dict>
+	<key>com.apple.Maps</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Maps</string>
+		<key>CFBundleExecutable</key>
+		<string>Maps</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.Maps</string>
+		<key>CFBundleName</key>
+		<string>Maps</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.MobileSMS</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Messages</string>
+		<key>CFBundleExecutable</key>
+		<string>Messages</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.MobileSMS</string>
+		<key>CFBundleName</key>
+		<string>Messages</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.Music</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Music</string>
+		<key>CFBundleExecutable</key>
+		<string>Music</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.Music</string>
+		<key>CFBundleName</key>
+		<string>Music</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.Preferences</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Settings</string>
+		<key>CFBundleExecutable</key>
+		<string>Settings</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.Preferences</string>
+		<key>CFBundleName</key>
+		<string>Settings</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.calculator</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Calculator</string>
+		<key>CFBundleExecutable</key>
+		<string>Calculator</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.calculator</string>
+		<key>CFBundleName</key>
+		<string>Calculator</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.camera</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Camera</string>
+		<key>CFBundleExecutable</key>
+		<string>Camera</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.camera</string>
+		<key>CFBundleName</key>
+		<string>Camera</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.mobilecal</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Calendar</string>
+		<key>CFBundleExecutable</key>
+		<string>Calendar</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.mobilecal</string>
+		<key>CFBundleName</key>
+		<string>Calendar</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.mobilenotes</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Notes</string>
+		<key>CFBundleExecutable</key>
+		<string>Notes</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.mobilenotes</string>
+		<key>CFBundleName</key>
+		<string>Notes</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.mobilephone</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Phone</string>
+		<key>CFBundleExecutable</key>
+		<string>Phone</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.mobilephone</string>
+		<key>CFBundleName</key>
+		<string>Phone</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.mobilesafari</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Safari</string>
+		<key>CFBundleExecutable</key>
+		<string>Safari</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.mobilesafari</string>
+		<key>CFBundleName</key>
+		<string>Safari</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.mobileslideshow</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Photos</string>
+		<key>CFBundleExecutable</key>
+		<string>Photos</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.mobileslideshow</string>
+		<key>CFBundleName</key>
+		<string>Photos</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.mobiletimer</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Clock</string>
+		<key>CFBundleExecutable</key>
+		<string>Clock</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.mobiletimer</string>
+		<key>CFBundleName</key>
+		<string>Clock</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.reminders</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Reminders</string>
+		<key>CFBundleExecutable</key>
+		<string>Reminders</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.reminders</string>
+		<key>CFBundleName</key>
+		<string>Reminders</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.sidecar</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Sidecar</string>
+		<key>CFBundleExecutable</key>
+		<string>Sidecar</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.sidecar</string>
+		<key>CFBundleName</key>
+		<string>Sidecar</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.weather</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Weather</string>
+		<key>CFBundleExecutable</key>
+		<string>Weather</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.weather</string>
+		<key>CFBundleName</key>
+		<string>Weather</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.apple.webapp</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>System</string>
+		<key>CFBundleDisplayName</key>
+		<string>Web</string>
+		<key>CFBundleExecutable</key>
+		<string>Web</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.apple.webapp</string>
+		<key>CFBundleName</key>
+		<string>Web</string>
+		<key>CFBundleShortVersionString</key>
+		<string>27.0</string>
+	</dict>
+	<key>com.example.app001</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 001</string>
+		<key>CFBundleExecutable</key>
+		<string>App001</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app001</string>
+		<key>CFBundleName</key>
+		<string>App001</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 001</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app002</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 002</string>
+		<key>CFBundleExecutable</key>
+		<string>App002</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app002</string>
+		<key>CFBundleName</key>
+		<string>App002</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 002</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app003</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 003</string>
+		<key>CFBundleExecutable</key>
+		<string>App003</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app003</string>
+		<key>CFBundleName</key>
+		<string>App003</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 003</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app004</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 004</string>
+		<key>CFBundleExecutable</key>
+		<string>App004</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app004</string>
+		<key>CFBundleName</key>
+		<string>App004</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>UIFileSharingEnabled</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 004</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app005</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 005</string>
+		<key>CFBundleExecutable</key>
+		<string>App005</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app005</string>
+		<key>CFBundleName</key>
+		<string>App005</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 005</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app006</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 006</string>
+		<key>CFBundleExecutable</key>
+		<string>App006</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app006</string>
+		<key>CFBundleName</key>
+		<string>App006</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 006</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app007</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 007</string>
+		<key>CFBundleExecutable</key>
+		<string>App007</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app007</string>
+		<key>CFBundleName</key>
+		<string>App007</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 007</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app008</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 008</string>
+		<key>CFBundleExecutable</key>
+		<string>App008</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app008</string>
+		<key>CFBundleName</key>
+		<string>App008</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 008</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app009</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 009</string>
+		<key>CFBundleExecutable</key>
+		<string>App009</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app009</string>
+		<key>CFBundleName</key>
+		<string>App009</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>UIFileSharingEnabled</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 009</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app010</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 010</string>
+		<key>CFBundleExecutable</key>
+		<string>App010</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app010</string>
+		<key>CFBundleName</key>
+		<string>App010</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 010</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app011</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 011</string>
+		<key>CFBundleExecutable</key>
+		<string>App011</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app011</string>
+		<key>CFBundleName</key>
+		<string>App011</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 011</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app012</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 012</string>
+		<key>CFBundleExecutable</key>
+		<string>App012</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app012</string>
+		<key>CFBundleName</key>
+		<string>App012</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 012</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app013</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 013</string>
+		<key>CFBundleExecutable</key>
+		<string>App013</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app013</string>
+		<key>CFBundleName</key>
+		<string>App013</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 013</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app014</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 014</string>
+		<key>CFBundleExecutable</key>
+		<string>App014</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app014</string>
+		<key>CFBundleName</key>
+		<string>App014</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 014</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app015</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 015</string>
+		<key>CFBundleExecutable</key>
+		<string>App015</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app015</string>
+		<key>CFBundleName</key>
+		<string>App015</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 015</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app016</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 016</string>
+		<key>CFBundleExecutable</key>
+		<string>App016</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app016</string>
+		<key>CFBundleName</key>
+		<string>App016</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 016</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app017</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 017</string>
+		<key>CFBundleExecutable</key>
+		<string>App017</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app017</string>
+		<key>CFBundleName</key>
+		<string>App017</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 017</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app018</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 018</string>
+		<key>CFBundleExecutable</key>
+		<string>App018</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app018</string>
+		<key>CFBundleName</key>
+		<string>App018</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 018</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app019</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 019</string>
+		<key>CFBundleExecutable</key>
+		<string>App019</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app019</string>
+		<key>CFBundleName</key>
+		<string>App019</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 019</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app020</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 020</string>
+		<key>CFBundleExecutable</key>
+		<string>App020</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app020</string>
+		<key>CFBundleName</key>
+		<string>App020</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 020</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app021</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 021</string>
+		<key>CFBundleExecutable</key>
+		<string>App021</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app021</string>
+		<key>CFBundleName</key>
+		<string>App021</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 021</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app022</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 022</string>
+		<key>CFBundleExecutable</key>
+		<string>App022</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app022</string>
+		<key>CFBundleName</key>
+		<string>App022</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 022</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app023</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 023</string>
+		<key>CFBundleExecutable</key>
+		<string>App023</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app023</string>
+		<key>CFBundleName</key>
+		<string>App023</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 023</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app024</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 024</string>
+		<key>CFBundleExecutable</key>
+		<string>App024</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app024</string>
+		<key>CFBundleName</key>
+		<string>App024</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 024</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app025</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 025</string>
+		<key>CFBundleExecutable</key>
+		<string>App025</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app025</string>
+		<key>CFBundleName</key>
+		<string>App025</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 025</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app026</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 026</string>
+		<key>CFBundleExecutable</key>
+		<string>App026</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app026</string>
+		<key>CFBundleName</key>
+		<string>App026</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 026</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app027</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 027</string>
+		<key>CFBundleExecutable</key>
+		<string>App027</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app027</string>
+		<key>CFBundleName</key>
+		<string>App027</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 027</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app028</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 028</string>
+		<key>CFBundleExecutable</key>
+		<string>App028</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app028</string>
+		<key>CFBundleName</key>
+		<string>App028</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 028</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app029</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 029</string>
+		<key>CFBundleExecutable</key>
+		<string>App029</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app029</string>
+		<key>CFBundleName</key>
+		<string>App029</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 029</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app030</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 030</string>
+		<key>CFBundleExecutable</key>
+		<string>App030</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app030</string>
+		<key>CFBundleName</key>
+		<string>App030</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 030</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app031</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 031</string>
+		<key>CFBundleExecutable</key>
+		<string>App031</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app031</string>
+		<key>CFBundleName</key>
+		<string>App031</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 031</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app032</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 032</string>
+		<key>CFBundleExecutable</key>
+		<string>App032</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app032</string>
+		<key>CFBundleName</key>
+		<string>App032</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 032</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app033</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 033</string>
+		<key>CFBundleExecutable</key>
+		<string>App033</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app033</string>
+		<key>CFBundleName</key>
+		<string>App033</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 033</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app034</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 034</string>
+		<key>CFBundleExecutable</key>
+		<string>App034</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app034</string>
+		<key>CFBundleName</key>
+		<string>App034</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 034</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app035</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 035</string>
+		<key>CFBundleExecutable</key>
+		<string>App035</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app035</string>
+		<key>CFBundleName</key>
+		<string>App035</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 035</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app036</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 036</string>
+		<key>CFBundleExecutable</key>
+		<string>App036</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app036</string>
+		<key>CFBundleName</key>
+		<string>App036</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 036</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app037</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 037</string>
+		<key>CFBundleExecutable</key>
+		<string>App037</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app037</string>
+		<key>CFBundleName</key>
+		<string>App037</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 037</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app038</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 038</string>
+		<key>CFBundleExecutable</key>
+		<string>App038</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app038</string>
+		<key>CFBundleName</key>
+		<string>App038</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 038</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app039</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 039</string>
+		<key>CFBundleExecutable</key>
+		<string>App039</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app039</string>
+		<key>CFBundleName</key>
+		<string>App039</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 039</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app040</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 040</string>
+		<key>CFBundleExecutable</key>
+		<string>App040</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app040</string>
+		<key>CFBundleName</key>
+		<string>App040</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 040</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app041</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 041</string>
+		<key>CFBundleExecutable</key>
+		<string>App041</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app041</string>
+		<key>CFBundleName</key>
+		<string>App041</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 041</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app042</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 042</string>
+		<key>CFBundleExecutable</key>
+		<string>App042</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app042</string>
+		<key>CFBundleName</key>
+		<string>App042</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 042</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app043</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 043</string>
+		<key>CFBundleExecutable</key>
+		<string>App043</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app043</string>
+		<key>CFBundleName</key>
+		<string>App043</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 043</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app044</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 044</string>
+		<key>CFBundleExecutable</key>
+		<string>App044</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app044</string>
+		<key>CFBundleName</key>
+		<string>App044</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 044</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app045</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 045</string>
+		<key>CFBundleExecutable</key>
+		<string>App045</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app045</string>
+		<key>CFBundleName</key>
+		<string>App045</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 045</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app046</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 046</string>
+		<key>CFBundleExecutable</key>
+		<string>App046</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app046</string>
+		<key>CFBundleName</key>
+		<string>App046</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 046</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app047</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 047</string>
+		<key>CFBundleExecutable</key>
+		<string>App047</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app047</string>
+		<key>CFBundleName</key>
+		<string>App047</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 047</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app048</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 048</string>
+		<key>CFBundleExecutable</key>
+		<string>App048</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app048</string>
+		<key>CFBundleName</key>
+		<string>App048</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 048</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app049</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 049</string>
+		<key>CFBundleExecutable</key>
+		<string>App049</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app049</string>
+		<key>CFBundleName</key>
+		<string>App049</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 049</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app050</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 050</string>
+		<key>CFBundleExecutable</key>
+		<string>App050</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app050</string>
+		<key>CFBundleName</key>
+		<string>App050</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 050</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app051</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 051</string>
+		<key>CFBundleExecutable</key>
+		<string>App051</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app051</string>
+		<key>CFBundleName</key>
+		<string>App051</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 051</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app052</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 052</string>
+		<key>CFBundleExecutable</key>
+		<string>App052</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app052</string>
+		<key>CFBundleName</key>
+		<string>App052</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 052</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app053</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 053</string>
+		<key>CFBundleExecutable</key>
+		<string>App053</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app053</string>
+		<key>CFBundleName</key>
+		<string>App053</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 053</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app054</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 054</string>
+		<key>CFBundleExecutable</key>
+		<string>App054</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app054</string>
+		<key>CFBundleName</key>
+		<string>App054</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 054</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app055</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 055</string>
+		<key>CFBundleExecutable</key>
+		<string>App055</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app055</string>
+		<key>CFBundleName</key>
+		<string>App055</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 055</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app056</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 056</string>
+		<key>CFBundleExecutable</key>
+		<string>App056</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app056</string>
+		<key>CFBundleName</key>
+		<string>App056</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 056</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app057</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 057</string>
+		<key>CFBundleExecutable</key>
+		<string>App057</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app057</string>
+		<key>CFBundleName</key>
+		<string>App057</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 057</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app058</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 058</string>
+		<key>CFBundleExecutable</key>
+		<string>App058</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app058</string>
+		<key>CFBundleName</key>
+		<string>App058</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 058</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app059</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 059</string>
+		<key>CFBundleExecutable</key>
+		<string>App059</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app059</string>
+		<key>CFBundleName</key>
+		<string>App059</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 059</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app060</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 060</string>
+		<key>CFBundleExecutable</key>
+		<string>App060</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app060</string>
+		<key>CFBundleName</key>
+		<string>App060</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 060</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app061</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 061</string>
+		<key>CFBundleExecutable</key>
+		<string>App061</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app061</string>
+		<key>CFBundleName</key>
+		<string>App061</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 061</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app062</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 062</string>
+		<key>CFBundleExecutable</key>
+		<string>App062</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app062</string>
+		<key>CFBundleName</key>
+		<string>App062</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 062</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app063</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 063</string>
+		<key>CFBundleExecutable</key>
+		<string>App063</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app063</string>
+		<key>CFBundleName</key>
+		<string>App063</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 063</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app064</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 064</string>
+		<key>CFBundleExecutable</key>
+		<string>App064</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app064</string>
+		<key>CFBundleName</key>
+		<string>App064</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 064</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app065</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 065</string>
+		<key>CFBundleExecutable</key>
+		<string>App065</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app065</string>
+		<key>CFBundleName</key>
+		<string>App065</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 065</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app066</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 066</string>
+		<key>CFBundleExecutable</key>
+		<string>App066</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app066</string>
+		<key>CFBundleName</key>
+		<string>App066</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 066</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app067</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 067</string>
+		<key>CFBundleExecutable</key>
+		<string>App067</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app067</string>
+		<key>CFBundleName</key>
+		<string>App067</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 067</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app068</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 068</string>
+		<key>CFBundleExecutable</key>
+		<string>App068</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app068</string>
+		<key>CFBundleName</key>
+		<string>App068</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 068</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app069</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 069</string>
+		<key>CFBundleExecutable</key>
+		<string>App069</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app069</string>
+		<key>CFBundleName</key>
+		<string>App069</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 069</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app070</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 070</string>
+		<key>CFBundleExecutable</key>
+		<string>App070</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app070</string>
+		<key>CFBundleName</key>
+		<string>App070</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 070</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app071</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 071</string>
+		<key>CFBundleExecutable</key>
+		<string>App071</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app071</string>
+		<key>CFBundleName</key>
+		<string>App071</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 071</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app072</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 072</string>
+		<key>CFBundleExecutable</key>
+		<string>App072</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app072</string>
+		<key>CFBundleName</key>
+		<string>App072</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 072</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app073</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 073</string>
+		<key>CFBundleExecutable</key>
+		<string>App073</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app073</string>
+		<key>CFBundleName</key>
+		<string>App073</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 073</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app074</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 074</string>
+		<key>CFBundleExecutable</key>
+		<string>App074</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app074</string>
+		<key>CFBundleName</key>
+		<string>App074</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 074</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app075</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 075</string>
+		<key>CFBundleExecutable</key>
+		<string>App075</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app075</string>
+		<key>CFBundleName</key>
+		<string>App075</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 075</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app076</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 076</string>
+		<key>CFBundleExecutable</key>
+		<string>App076</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app076</string>
+		<key>CFBundleName</key>
+		<string>App076</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 076</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app077</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 077</string>
+		<key>CFBundleExecutable</key>
+		<string>App077</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app077</string>
+		<key>CFBundleName</key>
+		<string>App077</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 077</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app078</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 078</string>
+		<key>CFBundleExecutable</key>
+		<string>App078</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app078</string>
+		<key>CFBundleName</key>
+		<string>App078</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 078</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app079</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 079</string>
+		<key>CFBundleExecutable</key>
+		<string>App079</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app079</string>
+		<key>CFBundleName</key>
+		<string>App079</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 079</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app080</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 080</string>
+		<key>CFBundleExecutable</key>
+		<string>App080</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app080</string>
+		<key>CFBundleName</key>
+		<string>App080</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 080</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app081</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 081</string>
+		<key>CFBundleExecutable</key>
+		<string>App081</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app081</string>
+		<key>CFBundleName</key>
+		<string>App081</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 081</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app082</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 082</string>
+		<key>CFBundleExecutable</key>
+		<string>App082</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app082</string>
+		<key>CFBundleName</key>
+		<string>App082</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 082</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app083</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 083</string>
+		<key>CFBundleExecutable</key>
+		<string>App083</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app083</string>
+		<key>CFBundleName</key>
+		<string>App083</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 083</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app084</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 084</string>
+		<key>CFBundleExecutable</key>
+		<string>App084</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app084</string>
+		<key>CFBundleName</key>
+		<string>App084</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 084</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app085</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 085</string>
+		<key>CFBundleExecutable</key>
+		<string>App085</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app085</string>
+		<key>CFBundleName</key>
+		<string>App085</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 085</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app086</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 086</string>
+		<key>CFBundleExecutable</key>
+		<string>App086</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app086</string>
+		<key>CFBundleName</key>
+		<string>App086</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 086</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app087</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 087</string>
+		<key>CFBundleExecutable</key>
+		<string>App087</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app087</string>
+		<key>CFBundleName</key>
+		<string>App087</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 087</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app088</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 088</string>
+		<key>CFBundleExecutable</key>
+		<string>App088</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app088</string>
+		<key>CFBundleName</key>
+		<string>App088</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 088</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app089</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 089</string>
+		<key>CFBundleExecutable</key>
+		<string>App089</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app089</string>
+		<key>CFBundleName</key>
+		<string>App089</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 089</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app090</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 090</string>
+		<key>CFBundleExecutable</key>
+		<string>App090</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app090</string>
+		<key>CFBundleName</key>
+		<string>App090</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 090</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app091</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 091</string>
+		<key>CFBundleExecutable</key>
+		<string>App091</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app091</string>
+		<key>CFBundleName</key>
+		<string>App091</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 091</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app092</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 092</string>
+		<key>CFBundleExecutable</key>
+		<string>App092</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app092</string>
+		<key>CFBundleName</key>
+		<string>App092</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 092</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app093</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 093</string>
+		<key>CFBundleExecutable</key>
+		<string>App093</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app093</string>
+		<key>CFBundleName</key>
+		<string>App093</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 093</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app094</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 094</string>
+		<key>CFBundleExecutable</key>
+		<string>App094</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app094</string>
+		<key>CFBundleName</key>
+		<string>App094</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 094</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app095</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 095</string>
+		<key>CFBundleExecutable</key>
+		<string>App095</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app095</string>
+		<key>CFBundleName</key>
+		<string>App095</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 095</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app096</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 096</string>
+		<key>CFBundleExecutable</key>
+		<string>App096</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app096</string>
+		<key>CFBundleName</key>
+		<string>App096</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 096</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app097</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 097</string>
+		<key>CFBundleExecutable</key>
+		<string>App097</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app097</string>
+		<key>CFBundleName</key>
+		<string>App097</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 097</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app098</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 098</string>
+		<key>CFBundleExecutable</key>
+		<string>App098</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app098</string>
+		<key>CFBundleName</key>
+		<string>App098</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 098</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app099</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 099</string>
+		<key>CFBundleExecutable</key>
+		<string>App099</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app099</string>
+		<key>CFBundleName</key>
+		<string>App099</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 099</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app100</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 100</string>
+		<key>CFBundleExecutable</key>
+		<string>App100</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app100</string>
+		<key>CFBundleName</key>
+		<string>App100</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 100</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app101</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 101</string>
+		<key>CFBundleExecutable</key>
+		<string>App101</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app101</string>
+		<key>CFBundleName</key>
+		<string>App101</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 101</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app102</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 102</string>
+		<key>CFBundleExecutable</key>
+		<string>App102</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app102</string>
+		<key>CFBundleName</key>
+		<string>App102</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 102</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app103</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 103</string>
+		<key>CFBundleExecutable</key>
+		<string>App103</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app103</string>
+		<key>CFBundleName</key>
+		<string>App103</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 103</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app104</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 104</string>
+		<key>CFBundleExecutable</key>
+		<string>App104</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app104</string>
+		<key>CFBundleName</key>
+		<string>App104</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 104</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app105</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 105</string>
+		<key>CFBundleExecutable</key>
+		<string>App105</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app105</string>
+		<key>CFBundleName</key>
+		<string>App105</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 105</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app106</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 106</string>
+		<key>CFBundleExecutable</key>
+		<string>App106</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app106</string>
+		<key>CFBundleName</key>
+		<string>App106</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 106</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app107</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 107</string>
+		<key>CFBundleExecutable</key>
+		<string>App107</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app107</string>
+		<key>CFBundleName</key>
+		<string>App107</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 107</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app108</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 108</string>
+		<key>CFBundleExecutable</key>
+		<string>App108</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app108</string>
+		<key>CFBundleName</key>
+		<string>App108</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 108</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app109</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 109</string>
+		<key>CFBundleExecutable</key>
+		<string>App109</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app109</string>
+		<key>CFBundleName</key>
+		<string>App109</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 109</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app110</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 110</string>
+		<key>CFBundleExecutable</key>
+		<string>App110</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app110</string>
+		<key>CFBundleName</key>
+		<string>App110</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 110</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app111</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 111</string>
+		<key>CFBundleExecutable</key>
+		<string>App111</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app111</string>
+		<key>CFBundleName</key>
+		<string>App111</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 111</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app112</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 112</string>
+		<key>CFBundleExecutable</key>
+		<string>App112</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app112</string>
+		<key>CFBundleName</key>
+		<string>App112</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 112</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app113</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 113</string>
+		<key>CFBundleExecutable</key>
+		<string>App113</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app113</string>
+		<key>CFBundleName</key>
+		<string>App113</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 113</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app114</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 114</string>
+		<key>CFBundleExecutable</key>
+		<string>App114</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app114</string>
+		<key>CFBundleName</key>
+		<string>App114</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 114</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app115</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 115</string>
+		<key>CFBundleExecutable</key>
+		<string>App115</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app115</string>
+		<key>CFBundleName</key>
+		<string>App115</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 115</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app116</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 116</string>
+		<key>CFBundleExecutable</key>
+		<string>App116</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app116</string>
+		<key>CFBundleName</key>
+		<string>App116</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 116</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app117</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 117</string>
+		<key>CFBundleExecutable</key>
+		<string>App117</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app117</string>
+		<key>CFBundleName</key>
+		<string>App117</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 117</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app118</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 118</string>
+		<key>CFBundleExecutable</key>
+		<string>App118</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app118</string>
+		<key>CFBundleName</key>
+		<string>App118</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 118</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app119</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 119</string>
+		<key>CFBundleExecutable</key>
+		<string>App119</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app119</string>
+		<key>CFBundleName</key>
+		<string>App119</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 119</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app120</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 120</string>
+		<key>CFBundleExecutable</key>
+		<string>App120</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app120</string>
+		<key>CFBundleName</key>
+		<string>App120</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 120</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app121</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 121</string>
+		<key>CFBundleExecutable</key>
+		<string>App121</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app121</string>
+		<key>CFBundleName</key>
+		<string>App121</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 121</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app122</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 122</string>
+		<key>CFBundleExecutable</key>
+		<string>App122</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app122</string>
+		<key>CFBundleName</key>
+		<string>App122</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 122</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app123</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 123</string>
+		<key>CFBundleExecutable</key>
+		<string>App123</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app123</string>
+		<key>CFBundleName</key>
+		<string>App123</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 123</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app124</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 124</string>
+		<key>CFBundleExecutable</key>
+		<string>App124</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app124</string>
+		<key>CFBundleName</key>
+		<string>App124</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 124</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app125</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 125</string>
+		<key>CFBundleExecutable</key>
+		<string>App125</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app125</string>
+		<key>CFBundleName</key>
+		<string>App125</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 125</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app126</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 126</string>
+		<key>CFBundleExecutable</key>
+		<string>App126</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app126</string>
+		<key>CFBundleName</key>
+		<string>App126</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 126</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app127</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 127</string>
+		<key>CFBundleExecutable</key>
+		<string>App127</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app127</string>
+		<key>CFBundleName</key>
+		<string>App127</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 127</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app128</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 128</string>
+		<key>CFBundleExecutable</key>
+		<string>App128</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app128</string>
+		<key>CFBundleName</key>
+		<string>App128</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 128</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app129</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 129</string>
+		<key>CFBundleExecutable</key>
+		<string>App129</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app129</string>
+		<key>CFBundleName</key>
+		<string>App129</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 129</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app130</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 130</string>
+		<key>CFBundleExecutable</key>
+		<string>App130</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app130</string>
+		<key>CFBundleName</key>
+		<string>App130</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 130</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app131</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 131</string>
+		<key>CFBundleExecutable</key>
+		<string>App131</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app131</string>
+		<key>CFBundleName</key>
+		<string>App131</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 131</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app132</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 132</string>
+		<key>CFBundleExecutable</key>
+		<string>App132</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app132</string>
+		<key>CFBundleName</key>
+		<string>App132</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 132</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app133</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 133</string>
+		<key>CFBundleExecutable</key>
+		<string>App133</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app133</string>
+		<key>CFBundleName</key>
+		<string>App133</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 133</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app134</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 134</string>
+		<key>CFBundleExecutable</key>
+		<string>App134</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app134</string>
+		<key>CFBundleName</key>
+		<string>App134</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 134</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app135</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 135</string>
+		<key>CFBundleExecutable</key>
+		<string>App135</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app135</string>
+		<key>CFBundleName</key>
+		<string>App135</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 135</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app136</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 136</string>
+		<key>CFBundleExecutable</key>
+		<string>App136</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app136</string>
+		<key>CFBundleName</key>
+		<string>App136</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 136</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app137</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 137</string>
+		<key>CFBundleExecutable</key>
+		<string>App137</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app137</string>
+		<key>CFBundleName</key>
+		<string>App137</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 137</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app138</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 138</string>
+		<key>CFBundleExecutable</key>
+		<string>App138</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app138</string>
+		<key>CFBundleName</key>
+		<string>App138</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 138</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app139</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 139</string>
+		<key>CFBundleExecutable</key>
+		<string>App139</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app139</string>
+		<key>CFBundleName</key>
+		<string>App139</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 139</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app140</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 140</string>
+		<key>CFBundleExecutable</key>
+		<string>App140</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app140</string>
+		<key>CFBundleName</key>
+		<string>App140</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 140</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app141</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 141</string>
+		<key>CFBundleExecutable</key>
+		<string>App141</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app141</string>
+		<key>CFBundleName</key>
+		<string>App141</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 141</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app142</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 142</string>
+		<key>CFBundleExecutable</key>
+		<string>App142</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app142</string>
+		<key>CFBundleName</key>
+		<string>App142</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 142</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app143</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 143</string>
+		<key>CFBundleExecutable</key>
+		<string>App143</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app143</string>
+		<key>CFBundleName</key>
+		<string>App143</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 143</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app144</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 144</string>
+		<key>CFBundleExecutable</key>
+		<string>App144</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app144</string>
+		<key>CFBundleName</key>
+		<string>App144</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 144</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app145</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 145</string>
+		<key>CFBundleExecutable</key>
+		<string>App145</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app145</string>
+		<key>CFBundleName</key>
+		<string>App145</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 145</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app146</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 146</string>
+		<key>CFBundleExecutable</key>
+		<string>App146</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app146</string>
+		<key>CFBundleName</key>
+		<string>App146</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 146</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app147</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 147</string>
+		<key>CFBundleExecutable</key>
+		<string>App147</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app147</string>
+		<key>CFBundleName</key>
+		<string>App147</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 147</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app148</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 148</string>
+		<key>CFBundleExecutable</key>
+		<string>App148</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app148</string>
+		<key>CFBundleName</key>
+		<string>App148</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 148</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app149</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 149</string>
+		<key>CFBundleExecutable</key>
+		<string>App149</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app149</string>
+		<key>CFBundleName</key>
+		<string>App149</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 149</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app150</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 150</string>
+		<key>CFBundleExecutable</key>
+		<string>App150</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app150</string>
+		<key>CFBundleName</key>
+		<string>App150</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Finance</string>
+			<key>genreId</key>
+			<integer>6015</integer>
+			<key>itemName</key>
+			<string>App 150</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app151</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 151</string>
+		<key>CFBundleExecutable</key>
+		<string>App151</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app151</string>
+		<key>CFBundleName</key>
+		<string>App151</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Lifestyle</string>
+			<key>genreId</key>
+			<integer>6012</integer>
+			<key>itemName</key>
+			<string>App 151</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app152</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 152</string>
+		<key>CFBundleExecutable</key>
+		<string>App152</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app152</string>
+		<key>CFBundleName</key>
+		<string>App152</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Productivity</string>
+			<key>genreId</key>
+			<integer>6007</integer>
+			<key>itemName</key>
+			<string>App 152</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app153</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 153</string>
+		<key>CFBundleExecutable</key>
+		<string>App153</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app153</string>
+		<key>CFBundleName</key>
+		<string>App153</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Entertainment</string>
+			<key>genreId</key>
+			<integer>6016</integer>
+			<key>itemName</key>
+			<string>App 153</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app154</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 154</string>
+		<key>CFBundleExecutable</key>
+		<string>App154</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app154</string>
+		<key>CFBundleName</key>
+		<string>App154</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Business</string>
+			<key>genreId</key>
+			<integer>6000</integer>
+			<key>itemName</key>
+			<string>App 154</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app155</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 155</string>
+		<key>CFBundleExecutable</key>
+		<string>App155</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app155</string>
+		<key>CFBundleName</key>
+		<string>App155</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Music</string>
+			<key>genreId</key>
+			<integer>6011</integer>
+			<key>itemName</key>
+			<string>App 155</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app156</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 156</string>
+		<key>CFBundleExecutable</key>
+		<string>App156</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app156</string>
+		<key>CFBundleName</key>
+		<string>App156</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Education</string>
+			<key>genreId</key>
+			<integer>6017</integer>
+			<key>itemName</key>
+			<string>App 156</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app157</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 157</string>
+		<key>CFBundleExecutable</key>
+		<string>App157</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app157</string>
+		<key>CFBundleName</key>
+		<string>App157</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Utilities</string>
+			<key>genreId</key>
+			<integer>6002</integer>
+			<key>itemName</key>
+			<string>App 157</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app158</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 158</string>
+		<key>CFBundleExecutable</key>
+		<string>App158</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app158</string>
+		<key>CFBundleName</key>
+		<string>App158</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Health &amp; Fitness</string>
+			<key>genreId</key>
+			<integer>6013</integer>
+			<key>itemName</key>
+			<string>App 158</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app159</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 159</string>
+		<key>CFBundleExecutable</key>
+		<string>App159</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app159</string>
+		<key>CFBundleName</key>
+		<string>App159</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Food &amp; Drink</string>
+			<key>genreId</key>
+			<integer>6023</integer>
+			<key>itemName</key>
+			<string>App 159</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app160</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 160</string>
+		<key>CFBundleExecutable</key>
+		<string>App160</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app160</string>
+		<key>CFBundleName</key>
+		<string>App160</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>IsDemotedApp</key>
+		<true/>
+		<key>IsPlaceholder</key>
+		<true/>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Travel</string>
+			<key>genreId</key>
+			<integer>6003</integer>
+			<key>itemName</key>
+			<string>App 160</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app161</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 161</string>
+		<key>CFBundleExecutable</key>
+		<string>App161</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app161</string>
+		<key>CFBundleName</key>
+		<string>App161</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Games</string>
+			<key>genreId</key>
+			<integer>6014</integer>
+			<key>itemName</key>
+			<string>App 161</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app162</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 162</string>
+		<key>CFBundleExecutable</key>
+		<string>App162</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app162</string>
+		<key>CFBundleName</key>
+		<string>App162</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Shopping</string>
+			<key>genreId</key>
+			<integer>6024</integer>
+			<key>itemName</key>
+			<string>App 162</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+	<key>com.example.app163</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleDisplayName</key>
+		<string>App 163</string>
+		<key>CFBundleExecutable</key>
+		<string>App163</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.app163</string>
+		<key>CFBundleName</key>
+		<string>App163</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.0</string>
+		<key>iTunesMetadata</key>
+		<dict>
+			<key>artistName</key>
+			<string>Example Developer</string>
+			<key>genre</key>
+			<string>Social Networking</string>
+			<key>genreId</key>
+			<integer>6005</integer>
+			<key>itemName</key>
+			<string>App 163</string>
+			<key>kind</key>
+			<string>software</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
